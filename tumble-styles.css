@@ -1,0 +1,28 @@
+/* Tumble Page Specific Styles */
+
+/* Image sections responsive */
+@media (max-width: 1200px) {
+    section[style*="padding: 0 186px"] {
+        padding: 0 80px !important;
+    }
+}
+
+@media (max-width: 1024px) {
+    section[style*="padding: 0 186px"] {
+        padding: 0 60px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    section[style*="padding: 0 186px"] {
+        padding: 0 30px !important;
+    }
+
+    section[style*="margin-bottom: 80px"] {
+        margin-bottom: 60px !important;
+    }
+
+    section[style*="margin-bottom: 40px"] {
+        margin-bottom: 30px !important;
+    }
+}

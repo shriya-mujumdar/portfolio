@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shriya - Product Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Toggle -->
+    <nav class="nav-container">
+        <div class="toggle-container">
+            <button class="toggle-btn active" data-page="work">Work</button>
+            <button class="toggle-btn" data-page="about">About me</button>
+        </div>
+    </nav>
+
+    <!-- Work Page -->
+    <div class="page work-page active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <!-- Top left stars -->
+                <svg class="star-decoration star-outline" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                </svg>
+                <svg class="star-decoration star-filled star-small-1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                </svg>
+                <img src="SVGS/pin.svg" alt="Star decoration" class="decoration pin">
+                <img src="SVGS/pencil.svg" alt="Pencil decoration" class="decoration pencil">
+                <h1 class="hero-title">Hello there, I'm Shriya!</h1>
+                <img src="SVGS/mug.svg" alt="Mug decoration" class="decoration mug">
+                <!-- Star near mug on right side -->
+                <svg class="star-decoration star-filled right-star" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                </svg>
+                <svg class="star-decoration star-filled right-star-2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                </svg>
+                <p class="hero-subtitle">A product designer based in Toronto.</p>
+            </div>
+            <div class="scroll-indicator">
+                <svg class="scroll-star" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                </svg>
+                <p>Scroll to see my work!</p>
+            </div>
+        </section>
+
+        <!-- Projects Grid -->
+        <section class="projects">
+            <a href="banker-match.html" class="project-card fade-in">
+                <div class="project-image" style="background-image: url('Thumbnails/Banker match thumbnail.png'); background-size: cover; background-position: center;"></div>
+                <h3 class="project-title">Banker Match Simulation @ Rocket</h3>
+                <div class="project-tags">
+                    <span class="tag">Research</span>
+                    <span class="tag">UI design</span>
+                </div>
+            </a>
+
+            <a href="ai-assistant.html" class="project-card fade-in">
+                <div class="project-image" style="background-image: url('Thumbnails/AI summary thumbnail.png'); background-size: cover; background-position: center;"></div>
+                <h3 class="project-title">AI Assistant @ Rocket</h3>
+                <div class="project-tags">
+                    <span class="tag">Research</span>
+                    <span class="tag">UI design</span>
+                </div>
+            </a>
+
+            <a href="hereafter.html" class="project-card fade-in">
+                <div class="project-image" style="background-image: url('here after/here after card.png'); background-size: cover; background-position: center;"></div>
+                <h3 class="project-title">Here after: A human-centred journalling application</h3>
+                <div class="project-tags">
+                    <span class="tag">Research</span>
+                    <span class="tag">UI design</span>
+                </div>
+            </a>
+
+            <a href="tumble.html" class="project-card fade-in">
+                <div class="project-image" style="background-image: url('tumble/Hero image.png'); background-size: cover; background-position: center;"></div>
+                <h3 class="project-title">Tumble</h3>
+                <div class="project-tags">
+                    <span class="tag">UX/UI</span>
+                    <span class="tag">Mobile App</span>
+                </div>
+            </a>
+        </section>
+    </div>
+
+    <!-- About Me Page -->
+    <div class="page about-page">
+        <section class="about-hero fade-in">
+            <div class="about-hero-content">
+                <!-- Main Title -->
+                <h1 class="about-title">Hello there, I'm Shriya!</h1>
+
+                <!-- Subtitle -->
+                <p class="about-subtitle">A graduate of York University's Bachelor of Design program, with a keen interest in product design, user research and front-end development.</p>
+            </div>
+        </section>
+
+        <!-- Image Grid Section -->
+        <section class="about-image-grid fade-in">
+            <img src="About me/About me grid.svg" alt="About me grid" class="about-grid-svg">
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h2 class="footer-title">Thank you for visiting!</h2>
+        <p class="footer-subtitle">Designed & coded by me!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

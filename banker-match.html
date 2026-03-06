@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banker Match Simulation @ Rocket - Shriya Mujumdar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="template-styles.css">
+    <link rel="stylesheet" href="banker-match-styles.css">
+    <script defer src="template-script.js"></script>
+    <script defer src="banker-match-script.js"></script>
+</head>
+<body>
+    <!-- Navigation Toggle -->
+    <nav class="nav-container">
+        <div class="toggle-container">
+            <button class="toggle-btn active" onclick="window.location.href='index.html'">Work</button>
+            <button class="toggle-btn" onclick="window.location.href='index.html#about'">About me</button>
+        </div>
+    </nav>
+
+    <!-- Hero Image -->
+    <section class="hero-image" style="background-image: url('banker match/banker match hero.svg');">
+    </section>
+
+    <!-- Project Header -->
+    <main class="content-wrapper" style="margin-bottom: 80px;">
+        <section class="project-header fade-in">
+            <div class="header-left">
+                <h1 class="project-title">Banker match sim @ Rocket</h1>
+                <div class="project-tags">
+                    <span class="tag">UX/UI</span>
+                    <span class="tag">Product development</span>
+                </div>
+            </div>
+            <div class="header-right">
+                <p class="body-text">This project focused on creating a web application that enables users to run simulations with the purpose of matching the right banker to the right lead. Users are able to configure simulations before being served results and analysis based on their data sources.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Video Walkthrough -->
+    <section class="fade-in video-section">
+        <video controls autoplay muted loop playsinline preload="metadata">
+            <source src="banker match/Banker match walk through.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <!-- Section: The Problem -->
+    <main class="content-wrapper" style="padding-top: 0; margin-bottom: 80px;">
+        <section class="content-section fade-in">
+            <div class="section-left">
+                <h2 class="section-heading">The problem</h2>
+            </div>
+            <div class="section-right">
+                <p class="body-text">I was presented with a early stage prototype that was built by a data science team and I was tasked with understanding the user needs and turning it into a fully functional, user centred web application. First, I started off by examining what was already built and finding ways to improve the user experience.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Problem Image Section -->
+    <section class="fade-in" style="padding: 0 186px; margin-bottom: 80px;">
+        <img src="banker match/the problem .svg" style="width: 100%; display: block; border-radius: 16px;">
+    </section>
+
+    <!-- Section: Initial Insights -->
+    <main class="content-wrapper" style="padding-top: 0; margin-bottom: 80px;">
+        <section class="content-section fade-in">
+            <div class="section-left">
+                <h2 class="section-heading">Initial insights</h2>
+            </div>
+            <div class="section-right">
+                <p class="body-text">The original interface built was segmented and hard to scale. It did not have a clear information architecture and lacked hierarchy.</p>
+                <p class="body-text">The data shown was overwhelming and not clearly organized, with no indication of what should be prioritized.</p>
+                <p class="body-text">The design was not visually appealing and did not utilize the design system.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Problem Cards Carousel -->
+    <section class="fade-in carousel-section" style="margin-bottom: 80px;">
+        <div class="carousel-container">
+            <div class="carousel-track-container">
+                <div class="carousel-track">
+                    <div class="carousel-card">
+                        <h3 class="carousel-card-title">No ability to track simulation progress</h3>
+                        <p class="carousel-card-text">In the original design, the user could not track simulation progress and had to manually refresh to determine if it has been completed or not. This was inconvenient since simulations can take hours to load due to large data sets.</p>
+                    </div>
+                    <div class="carousel-card">
+                        <h3 class="carousel-card-title">Lack of confirmation</h3>
+                        <p class="carousel-card-text">Throughout the original design, there was a lack of confirmation screens to reinforce the users decision. Furthermore, there were no completion notifications which made it challenging to determine when the simulation was completed.</p>
+                    </div>
+                    <div class="carousel-card">
+                        <h3 class="carousel-card-title">Segmented user flow</h3>
+                        <p class="carousel-card-text">In the original design, users had to manually navigate to separate screens to input simulation details. These could be consolidated into one.</p>
+                    </div>
+                    <div class="carousel-card">
+                        <h3 class="carousel-card-title">Lack of visual hierarchy</h3>
+                        <p class="carousel-card-text">The simulation ended with a data-heavy analysis, which originally showed a lot of information all at once. This could be improved by better visual hierarchy, spacing and sectioning information.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="carousel-indicators"></div>
+    </section>
+
+    <!-- Design Approach Section -->
+    <main class="content-wrapper" style="padding-top: 80px; margin-bottom: 80px;">
+        <section class="content-section fade-in">
+            <div class="section-left">
+                <h2 class="section-heading">My design approach</h2>
+            </div>
+            <div class="section-right">
+                <p class="body-text">To solve these issues, I mapped out a new user flow that intuitively guides the user through the process of creating a new simulation, tracking the progress, receiving a completion notification and finally viewing the analysis.</p>
+                <p class="body-text">I also added new functionalities, including saving simulation results, saving drafts, searching and filtering saved simulations and notifications.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- User Flow Diagram -->
+    <section class="fade-in userflow-section" style="margin-bottom: 80px;">
+        <img src="banker match/userflow.svg" alt="User flow diagram" style="width: 100%; display: block;">
+    </section>
+
+    <!-- Final Product Section -->
+    <main class="content-wrapper" style="padding-top: 0; margin-bottom: 80px;">
+        <section class="content-section fade-in">
+            <div class="section-left">
+                <h2 class="section-heading">Final product</h2>
+            </div>
+            <div class="section-right">
+                <p class="body-text">The redesigned interface features four key improvements that enhance user experience and streamline the simulation workflow.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Final Product Cards Carousel -->
+    <section class="fade-in final-product-section" style="margin-bottom: 80px;">
+        <div class="final-product-carousel">
+            <div class="final-product-cards-container">
+                <div class="final-product-cards-track">
+                    <!-- Home Page Card -->
+                    <div class="final-product-card active" data-feature="home">
+                        <button class="carousel-nav carousel-nav-prev" aria-label="Previous feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+
+                        <div class="final-product-card-inner">
+                            <div class="final-product-header">
+                                <h3 class="final-product-title">Home page</h3>
+                                <div class="final-product-description">
+                                    <p>The original design did not have a home page and the user would start on the 'create new simulation' page by default. This felt disorienting.</p>
+                                    <p>To address this, I designed a home page for the product where users can view and search saved simulations, track progress and view notifications.</p>
+                                </div>
+                            </div>
+                            <div class="final-product-image">
+                                <img src="banker match/final product cards/Home.svg" alt="Home page feature">
+                            </div>
+                            <!-- Indicators inside card -->
+                            <div class="final-product-indicators">
+                                <span class="final-product-indicator active"></span>
+                                <span class="final-product-indicator"></span>
+                                <span class="final-product-indicator"></span>
+                                <span class="final-product-indicator"></span>
+                            </div>
+                        </div>
+
+                        <button class="carousel-nav carousel-nav-next" aria-label="Next feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Configurations Card -->
+                    <div class="final-product-card" data-feature="configurations">
+                        <button class="carousel-nav carousel-nav-prev" aria-label="Previous feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+
+                        <div class="final-product-card-inner">
+                            <div class="final-product-header">
+                                <h3 class="final-product-title">Configurations</h3>
+                                <div class="final-product-description">
+                                    <p>All the configuration fields are now in a dedicated page. In the original design, the user had to navigate to various pages to fill out the required fields.</p>
+                                </div>
+                            </div>
+                            <div class="final-product-image">
+                                <img src="banker match/final product cards/Config.svg" alt="Configurations feature">
+                            </div>
+                            <!-- Indicators inside card -->
+                            <div class="final-product-indicators">
+                                <span class="final-product-indicator"></span>
+                                <span class="final-product-indicator active"></span>
+                                <span class="final-product-indicator"></span>
+                                <span class="final-product-indicator"></span>
+                            </div>
+                        </div>
+
+                        <button class="carousel-nav carousel-nav-next" aria-label="Next feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Progress Tracker Card -->
+                    <div class="final-product-card" data-feature="progress-tracker">
+                        <button class="carousel-nav carousel-nav-prev" aria-label="Previous feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+
+                        <div class="final-product-card-inner">
+                            <div class="final-product-header">
+                                <h3 class="final-product-title">Progress tracker</h3>
+                                <div class="final-product-description">
+                                    <p>Users can access the progress tracker through the home page.</p>
+                                    <p>This functionality aims to make it easy for users to know how long they might have to wait for the simulation to be completed. It also provides the ability to review the configurations again in case users want to pause or cancel to make changes.</p>
+                                </div>
+                            </div>
+                            <div class="final-product-image">
+                                <img src="banker match/final product cards/Progress tracker.svg" alt="Progress tracker feature">
+                            </div>
+                            <!-- Indicators inside card -->
+                            <div class="final-product-indicators">
+                                <span class="final-product-indicator"></span>
+                                <span class="final-product-indicator"></span>
+                                <span class="final-product-indicator active"></span>
+                                <span class="final-product-indicator"></span>
+                            </div>
+                        </div>
+
+                        <button class="carousel-nav carousel-nav-next" aria-label="Next feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Analysis Card -->
+                    <div class="final-product-card" data-feature="analysis">
+                        <button class="carousel-nav carousel-nav-prev" aria-label="Previous feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+
+                        <div class="final-product-card-inner">
+                            <div class="final-product-header">
+                                <h3 class="final-product-title">Analysis</h3>
+                                <div class="final-product-description">
+                                    <p>Once the simulation results are ready, users can view analysis.</p>
+                                    <p>Data visualization improvements were made to this page in order to prevent information overload and present the data in an organized manner to make it easier to scan.</p>
+                                </div>
+                            </div>
+                            <div class="final-product-image">
+                                <img src="banker match/final product cards/Analysis.svg" alt="Analysis feature">
+                            </div>
+                            <!-- Indicators inside card -->
+                            <div class="final-product-indicators">
+                                <span class="final-product-indicator"></span>
+                                <span class="final-product-indicator"></span>
+                                <span class="final-product-indicator"></span>
+                                <span class="final-product-indicator active"></span>
+                            </div>
+                        </div>
+
+                        <button class="carousel-nav carousel-nav-next" aria-label="Next feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h2 class="footer-title">Thank you for visiting!</h2>
+        <p class="footer-subtitle">Designed & coded by me!</p>
+    </footer>
+</body>
+</html>

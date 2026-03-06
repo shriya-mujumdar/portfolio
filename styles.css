@@ -1,0 +1,479 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Instrument Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: #EBE8DD;
+    background-image: radial-gradient(circle, #d4d1c6 1px, transparent 1px);
+    background-size: 20px 20px;
+    color: #1a1a1a;
+    line-height: 1.6;
+}
+
+/* Navigation */
+.nav-container {
+    position: sticky;
+    top: 48px;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    z-index: 100;
+    margin-bottom: 40px;
+}
+
+.toggle-container {
+    background: rgba(74, 74, 74, 0.7);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 50px;
+    padding: 4px;
+    display: inline-flex;
+    gap: 4px;
+}
+
+.toggle-btn {
+    background-color: transparent;
+    color: #ffffff;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 50px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: 400;
+}
+
+.toggle-btn.active {
+    background-color: #1a1a1a;
+}
+
+/* Page Toggle */
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    min-height: 130vh;
+    position: relative;
+    padding-top: calc(50vh - 150px);
+    padding-bottom: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+/* Star decorations */
+.star-decoration {
+    position: absolute;
+    top: -5px;
+    left: calc(18% - 15px);
+}
+
+.star-outline {
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke: #1a1a1a;
+    stroke-width: 2px;
+    transform: rotate(-15deg);
+}
+
+.star-filled {
+    fill: #1a1a1a;
+}
+
+.star-small-1 {
+    width: 12px;
+    height: 12px;
+    top: 10px;
+    left: calc(18% - 15px + 26px);
+}
+
+/* Star near mug on right side */
+.right-star {
+    width: 12px;
+    height: 12px;
+    top: 133px;
+    left: auto;
+    right: calc(10% + 22px);
+}
+
+.right-star-2 {
+    width: 16px;
+    height: 16px;
+    top: 115px;
+    left: auto;
+    right: calc(10% + 40px);
+    transform: rotate(15deg);
+}
+
+.hero-content {
+    position: relative;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.hero-title {
+    font-size: 48px;
+    font-weight: 400;
+    margin-bottom: 8px;
+    font-family: 'Instrument Serif', Georgia, serif;
+    line-height: 1.2;
+    color: #2a2a2a;
+}
+
+.hero-subtitle {
+    font-size: 18px;
+    color: #4a4a4a;
+    font-weight: 300;
+    margin-top: 0;
+    line-height: 1.4;
+}
+
+/* Decorative Icons */
+.decoration {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+}
+
+.pin {
+    top: -16px;
+    right: calc(20% - 8px);
+    width: 39px;
+    height: 39px;
+}
+
+.pencil {
+    top: 55px;
+    left: calc(12% + 10px);
+    width: 100px;
+    height: 100px;
+    transform: rotate(0deg);
+}
+
+.mug {
+    top: 50px;
+    right: calc(10% + 25px);
+    width: 80px;
+    height: 80px;
+}
+
+/* Scroll Indicator */
+.scroll-indicator {
+    margin-top: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.scroll-star {
+    width: 18px;
+    height: 18px;
+    fill: #1a1a1a;
+    animation: bounce 1.5s ease-in-out infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.scroll-indicator p {
+    font-size: 14px;
+    color: #4a4a4a;
+}
+
+/* Projects Section */
+.projects {
+    max-width: 1200px;
+    margin: -230px auto 0;
+    padding: 0 60px 120px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+}
+
+/* Progressive Disclosure */
+.fade-in {
+    opacity: 0;
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+}
+
+/* Project Card Animation */
+.project-card.fade-in {
+    transform: scale(0.95);
+}
+
+.project-card.fade-in.visible {
+    transform: scale(1);
+}
+
+.project-card.fade-in:nth-child(1),
+.project-card.fade-in:nth-child(2) {
+    transition-delay: 0s;
+}
+
+.project-card.fade-in:nth-child(3),
+.project-card.fade-in:nth-child(4) {
+    transition-delay: 0.15s;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.3s ease;
+}
+
+.project-image:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    cursor: pointer;
+}
+
+.project-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background-color: #D8D4E8;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-title {
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 16px;
+    font-family: 'Instrument Serif', Georgia, serif;
+    color: #1a1a1a;
+}
+
+.project-tags {
+    display: flex;
+    gap: 12px;
+}
+
+.tag {
+    padding: 8px 20px;
+    border: 1px solid #4a4a4a;
+    border-radius: 50px;
+    font-size: 14px;
+    color: #4a4a4a;
+    font-weight: 300;
+}
+
+/* About Page */
+.about-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 80px 20px 200px;
+}
+
+.about-content h2 {
+    font-size: 42px;
+    font-weight: 400;
+    margin-bottom: 24px;
+    font-family: 'Instrument Serif', Georgia, serif;
+}
+
+.about-content p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #4a4a4a;
+}
+
+/* Footer */
+.footer {
+    background-color: #2a2a2a;
+    color: #ffffff;
+    padding: 80px 60px;
+    margin-top: auto;
+}
+
+.footer-title {
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 12px;
+    font-family: 'Instrument Serif', Georgia, serif;
+}
+
+.footer-subtitle {
+    font-size: 16px;
+    font-weight: 300;
+    color: #ffffff;
+}
+
+/* About Me Page Styles */
+.about-page {
+    background-color: #EBE8DD;
+    background-image: radial-gradient(circle, #d4d1c6 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+.about-hero {
+    padding: 100px 60px 0;
+    position: relative;
+}
+
+.about-hero-content {
+    position: relative;
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.about-title {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin-bottom: 8px;
+    color: #2a2a2a;
+}
+
+.about-subtitle {
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1.4;
+    color: #4a4a4a;
+    margin-top: 0;
+    margin-bottom: 40px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Illustration Positioning - matching home page exactly */
+.about-illustration {
+    position: absolute;
+}
+
+.about-illustration.pencil {
+    top: 55px;
+    left: calc(12% + 10px);
+    width: 100px;
+    height: 100px;
+    transform: rotate(0deg);
+}
+
+.about-illustration.mug {
+    top: 50px;
+    right: calc(10% + 25px);
+    width: 80px;
+    height: 80px;
+}
+
+.about-illustration.pin {
+    top: -16px;
+    right: calc(20% - 8px);
+    width: 39px;
+    height: 39px;
+}
+
+/* Image Grid */
+.about-image-grid {
+    padding: 0 400px 80px;
+    background-color: transparent;
+}
+
+/* About Grid SVG */
+.about-grid-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    max-width: 100%;
+}
+
+/* Removed duplicate about-footer - using main footer only */
+
+/* Responsive Design */
+@media (max-width: 1400px) {
+    .about-image-grid {
+        padding: 0 200px 80px;
+    }
+}
+
+@media (max-width: 1024px) {
+    /* About Me Tablet Styles */
+    .about-title {
+        font-size: 56px;
+    }
+
+    .about-subtitle {
+        font-size: 20px;
+    }
+
+    /* Keep illustration sizes consistent */
+
+    .about-image-grid {
+        padding: 0 100px 80px;
+    }
+}
+
+@media (max-width: 768px) {
+    .projects {
+        grid-template-columns: 1fr;
+        padding: 0 30px 80px;
+        gap: 40px;
+    }
+
+    .hero-title {
+        font-size: 36px;
+    }
+
+    .decoration {
+        display: none;
+    }
+
+    .toggle-btn {
+        padding: 10px 24px;
+        font-size: 14px;
+    }
+
+    .footer {
+        padding: 60px 30px;
+    }
+
+    /* About Me Mobile Styles */
+    .about-hero {
+        padding: 80px 30px 0;
+    }
+
+    .about-title {
+        font-size: 42px;
+        margin-bottom: 8px;
+    }
+
+    .about-subtitle {
+        font-size: 18px;
+    }
+
+    .about-illustration {
+        display: none;
+    }
+
+    .about-image-grid {
+        padding: 0 30px 60px;
+    }
+}
